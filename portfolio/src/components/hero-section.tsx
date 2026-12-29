@@ -25,7 +25,6 @@ const cto: TechLeader = {
     'Team Management', 'Strategic Planning'
   ],
   certifications: [
-    'AWS Solution Architect Associate',
     'AWS DevOps Engineer Professional'
   ]
 }`
@@ -182,8 +181,6 @@ export function HeroSection() {
                 <span className="text-yellow-500 mr-1">✨</span>
                 <span>16+ Years Experience</span>
               </div>
-              <span>•</span>
-              <div>3 Certifications</div>
             </motion.div>
 
             {/* Skills Tags */}

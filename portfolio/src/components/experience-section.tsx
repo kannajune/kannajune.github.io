@@ -51,7 +51,7 @@ const experiences = [
       "Grew the web and mobile engineering organization from a single engineer to 35 people over seven years, building out front-end, mobile, and QA teams as the org scaled",
       "Appointed and managed five tech leads reporting directly to me, setting team structure, review cadence, and career development",
       "Owned technical hiring end to end as the team scaled — designed the interview process and question sets, ran the technical round personally, and made final compensation and headcount decisions",
-      "Delivered for enterprise clients including Toyota, DBS Bank, TATA Capital, Amex, IDFC First Bank, Federal Bank, AU Bank, and Volkswagen, with delivery spanning India, South-East Asia, ANZ, and North Asia",
+      "Delivered for enterprise clients including two global carmakers, an international card company, a leading Asian bank, and several large Indian banks and lenders, with delivery spanning India, South-East Asia, ANZ, and North Asia",
       "Led cross-functional development teams, driving architectural decisions for frontend and mobile platforms while consistently delivering secure, high-quality products",
       "Architected and built comprehensive frontend and mobile application frameworks, serving as key decision-maker for technology stack and implementation strategies",
       "Spearheaded migration of legacy Angular 1.5 system to Angular 14, significantly improving application performance, security, and maintainability for enterprise applications",

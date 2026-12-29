@@ -13,11 +13,6 @@ interface Certification {
 
 const certifications: Certification[] = [
   {
-    name: "AWS Certified Solutions Architect – Associate",
-    issuer: "Amazon Web Services",
-    focus: "Designing distributed, resilient, cost-optimized systems on AWS",
-  },
-  {
     name: "AWS Certified DevOps Engineer – Professional",
     issuer: "Amazon Web Services",
     focus: "CI/CD, infrastructure as code, and operational excellence at scale",
@@ -54,7 +49,7 @@ export function CertificationsSection() {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {certifications.map((cert, index) => (
             <motion.div
               key={cert.name}
