@@ -40,8 +40,8 @@ export function Footer() {
               &lt;Kannan /&gt;
             </div>
             <p className="text-gray-400 leading-relaxed">
-              Chief Technology Officer with 16+ years of experience in cloud-native architectures,
-              scalable systems, and technology leadership.
+              CTO with 16+ years in software. I help teams use AI safely, in their code and in
+              their product.
             </p>
           </motion.div>
 

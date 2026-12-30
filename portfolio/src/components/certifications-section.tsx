@@ -13,14 +13,14 @@ interface Certification {
 
 const certifications: Certification[] = [
   {
-    name: "AWS Certified DevOps Engineer – Professional",
+    name: "AWS Certified DevOps Engineer Professional",
     issuer: "Amazon Web Services",
     focus: "CI/CD, infrastructure as code, and operational excellence at scale",
   },
   {
-    name: "SystemsExpert — Systems Design",
+    name: "SystemsExpert: Systems Design",
     issuer: "AlgoExpert",
-    focus: "Passed the systems design assessment — distributed systems & scalability",
+    focus: "Passed the systems design assessment, distributed systems & scalability",
     date: "Jul 2024",
     url: "https://certificate.algoexpert.io/SystemsExpert%20Certificate%20SE-9a3aa1c7ba",
   },

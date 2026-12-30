@@ -6,70 +6,29 @@ import { ChevronDown, ExternalLink, ArrowRight } from "lucide-react"
 
 const codeSnippets = [
   {
-    language: "TypeScript",
-    code: `interface TechLeader {
-  name: string
-  title: 'Chief Technology Officer'
-  experience: number
-  specializations: string[]
-  certifications: string[]
-}
+    language: "Safe AI coding",
+    code: `# How an AI change reaches production
 
-const cto: TechLeader = {
-  name: 'Kannan Dharmalingam',
-  title: 'Chief Technology Officer',
-  experience: 16,
-  specializations: [
-    'Cloud-Native Architecture', 'Scalable Data Pipelines',
-    'Distributed Systems', 'UI/UX Leadership',
-    'Team Management', 'Strategic Planning'
-  ],
-  certifications: [
-    'AWS DevOps Engineer Professional'
-  ]
-}`
+plan      a person approves it
+build     the agent writes the code
+review    a second agent checks it
+test      no passing tests, no commit
+ship      a person approves the release
+
+# Always blocked
+- reading secret files
+- commits with failing tests
+- deployments nobody approved`
   },
   {
-    language: "Architecture",
-    code: `// 🏗️ Enterprise Architecture & Leadership
-// kubectl apply -f microservices/
-// terraform plan -var-file="prod.tfvars"
-// docker-compose -f docker-compose.prod.yml up
-// npm run build:enterprise
-// pytest --cov=src tests/
-// git flow release start v2.0.0
+    language: "AI feature to production",
+    code: `# Before an AI feature goes live
 
-export class CTOStrategy {
-  async buildScalableArchitecture() {
-    return this.designCloudNative()
-              .implementMicroservices()
-              .orchestrateWithKubernetes()
-              .optimizePerformance()
-  }
-}`
-  },
-  {
-    language: "Python",
-    code: `class TechnologyLeader:
-    def __init__(self):
-        self.role = "Chief Technology Officer"
-        self.experience_years = 16
-        self.core_skills = [
-            "React", "Angular", "Node.js", "Python",
-            "Azure", "Kubernetes", "Data Pipelines",
-            "Zustand", "React Query", "Tailwind CSS"
-        ]
-        self.leadership_areas = [
-            "Architecture Design", "Team Management",
-            "Strategic Planning", "Digital Strategy",
-            "Process Enhancement", "Innovation"
-        ]
-
-    def lead_technology_transformation(self):
-        return (self.assess_current_state()
-                   .design_target_architecture()
-                   .build_high_performance_teams()
-                   .deliver_scalable_solutions())`
+evaluate  measure it on real cases
+limit     cap the cost per user
+guard     check inputs and outputs
+trace     log every step it takes
+approve   keep a person on risky actions`
   }
 ]
 
@@ -152,7 +111,7 @@ export function HeroSection() {
                 transition={{ delay: 0.4 }}
                 className="text-xl sm:text-2xl font-semibold text-gray-700 dark:text-gray-300"
               >
-                Hands-on Engineering Leader — Enterprise AI Delivery & Team Building
+                I help software teams use AI safely, in their code and in their product
               </motion.h2>
             </div>
 
@@ -162,12 +121,10 @@ export function HeroSection() {
               transition={{ delay: 0.5 }}
               className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed"
             >
-              Hands-on engineering leader with 16+ years building and scaling cloud-native
-              platforms, AI systems, and the teams that ship them. At Sumeru I grew the web
-              and mobile engineering org from a single person to 35, appointing five tech
-              leads and owning hiring and compensation. Most of my delivery has been embedded
-              with enterprise BFSI customers across India, SEA, and ANZ — most recently
-              focused on production AI: LLM, RAG, and agentic systems.
+              I am a CTO who still writes code. I spent most of my career building systems for banks
+              and lenders, where a wrong release costs money. Now I bring the same control to teams
+              that build with AI: clear rules, a separate review, tests before every commit, and a
+              person who approves each release.
             </motion.p>
 
             {/* Stats */}
@@ -175,12 +132,11 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6 }}
-              className="flex items-center space-x-6 text-sm text-gray-600 dark:text-gray-400"
+              className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-600 dark:text-gray-400"
             >
-              <div className="flex items-center">
-                <span className="text-yellow-500 mr-1">✨</span>
-                <span>16+ Years Experience</span>
-              </div>
+              <span><b>16+</b> years in software</span>
+              <span><b>300,000+</b> bank transactions a day</span>
+              <span><b>50,000+</b> users on a collections platform</span>
             </motion.div>
 
             {/* Skills Tags */}
@@ -190,7 +146,7 @@ export function HeroSection() {
               transition={{ delay: 0.7 }}
               className="flex flex-wrap gap-3 mb-8"
             >
-              {['AWS', 'JavaScript', 'Python', 'Kubernetes', 'React', 'ETL', 'Azure', 'Node.js'].map((skill, index) => (
+              {['Claude Code', 'MCP', 'LangGraph', 'RAG', 'Python', 'TypeScript', 'AWS', 'Azure'].map((skill, index) => (
                 <span
                   key={index}
                   className="px-4 py-2 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-full text-sm font-medium"
@@ -280,7 +236,7 @@ export function HeroSection() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1 }}
-          className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+          className="hidden lg:block absolute bottom-8 left-1/2 transform -translate-x-1/2"
         >
           <button
             onClick={scrollToAbout}

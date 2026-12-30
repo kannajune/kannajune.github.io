@@ -13,47 +13,47 @@ interface Project {
 
 const featuredProjects: Project[] = [
   {
+    title: "mcp-architect",
+    description: "Open source tool, published on PyPI. It gives AI coding assistants a real map of a codebase: structure, dependencies and risky files. It runs on your own machine, so the code never leaves it.",
+    techStack: ["Python", "MCP", "Claude", "Open source"],
+    liveUrl: "https://github.com/kannajune/mcp-architect",
+    year: "2026"
+  },
+  {
+    title: "steerd",
+    description: "Open source, early version. When an AI coding agent wants to run a command, you approve, correct or reject it from your phone.",
+    techStack: ["Python", "Claude Code hooks", "Open source"],
+    liveUrl: "https://github.com/kannajune/steerd",
+    year: "2026"
+  },
+  {
+    title: "IoT vending machine platform",
+    description: "Moved from constant polling to an event driven design. Cloud cost fell by more than 80% and no features were lost.",
+    techStack: ["Python", "FastAPI", "MQTT", "C++"],
+    year: "2024"
+  }
+]
+
+const otherProjects: Project[] = [
+  {
     title: "Wibely",
-    description: "Consumer-facing entertainment discovery and recommendation platform with AI-powered personalization and social sharing features.",
+    description: "Entertainment discovery and recommendation platform with personalization and social sharing.",
     techStack: ["Java", "React Native", "Node.js"],
     liveUrl: "https://wibely.com",
     year: "2021"
   },
   {
     title: "Five Element Organic",
-    description: "Scalable e-commerce website & mobile app with product catalog, secure payments, and order management system.",
+    description: "Online store and mobile app with product catalog, payments and order management.",
     techStack: ["Laravel", "MySQL", "Node.js", "React Native"],
     liveUrl: "https://fiveelementorganic.com",
     year: "2020"
   },
   {
-    title: "Vasantham Learning",
-    description: "Comprehensive learning management system (LMS) with student enrollment, course management, and integrated payments.",
-    techStack: ["Angular", "Laravel", "MySQL"],
-    liveUrl: "https://vasanthamlearning.com",
-    year: "2022"
-  }
-]
-
-const otherProjects: Project[] = [
-  {
     title: "HipHop Tamizha",
-    description: "Official artist website and mobile app featuring music streaming, event updates, and an online retail store.",
+    description: "Official artist website and mobile app with music, events and an online store.",
     techStack: ["Laravel", "MySQL", "React Native"],
     liveUrl: "https://hiphoptamizha.com",
-    year: "2024"
-  },
-  {
-    title: "AMS – Pipeline Project Management",
-    description: "Project management system with employee attendance tracking and payroll management features.",
-    techStack: ["Angular", "Laravel", "PostgreSQL", "AWS"],
-    liveUrl: "https://amsprojects.in",
-    year: "2025"
-  },
-  {
-    title: "IoT Vending Machine Platform",
-    description: "Complete IoT platform with admin dashboard for vending machine management and real-time monitoring.",
-    techStack: ["Python", "FastAPI", "Angular", "MQTT", "C++"],
     year: "2024"
   }
 ]
@@ -85,34 +85,6 @@ export function ProjectsSection() {
               viewport={{ once: true }}
               className="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all group"
             >
-              {/* Project Preview */}
-              <div className="relative aspect-video bg-gray-100 dark:bg-gray-700">
-                <div className="absolute top-4 right-4">
-                  <span className="px-3 py-1 bg-emerald-500 text-white text-xs font-medium rounded-full">
-                    Live
-                  </span>
-                </div>
-                <div className="absolute top-4 left-4">
-                  <span className="px-3 py-1 bg-black/20 text-white text-xs font-medium rounded-full">
-                    {project.year}
-                  </span>
-                </div>
-                {/* View Live Overlay */}
-                {project.liveUrl && (
-                  <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="px-4 py-2 bg-white text-gray-900 rounded-lg hover:bg-gray-100 transition-colors flex items-center"
-                    >
-                      <ExternalLink className="w-4 h-4 mr-2" />
-                      View Live
-                    </a>
-                  </div>
-                )}
-              </div>
-
               {/* Project Info */}
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3">
@@ -121,6 +93,17 @@ export function ProjectsSection() {
                 <p className="text-gray-600 dark:text-gray-400 mb-6">
                   {project.description}
                 </p>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mb-6 inline-flex items-center text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
+                  >
+                    <ExternalLink className="w-4 h-4 mr-1" />
+                    Read the code
+                  </a>
+                )}
                 <div>
                   <h4 className="text-sm font-semibold text-gray-900 dark:text-white mb-3">
                     Tech Stack:
@@ -150,7 +133,7 @@ export function ProjectsSection() {
           className="mt-20"
         >
           <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">
-            Other Projects
+            Earlier Projects
           </h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {otherProjects.map((project, index) => (

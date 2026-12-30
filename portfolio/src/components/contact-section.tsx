@@ -128,8 +128,8 @@ export function ContactSection() {
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full mx-auto mb-6" />
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            The best way to reach me is by email or LinkedIn. Happy to talk through the
-            work below.
+            Tell me what your team builds and where AI is slowing you down or worrying you.
+            I reply by email.
           </p>
         </motion.div>
 
@@ -180,7 +180,7 @@ export function ContactSection() {
             {/* Social Links */}
             <div>
               <h4 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">
-                Follow Me
+                Profiles
               </h4>
               <div className="flex space-x-4">
                 {socialLinks.map((social, index) => (

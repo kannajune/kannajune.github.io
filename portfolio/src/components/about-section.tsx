@@ -1,33 +1,28 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Code, Heart, Lightbulb, Brain, Cloud } from "lucide-react"
+import { Code, Shield, Brain, Compass } from "lucide-react"
 
 const focusAreas = [
   {
     icon: Code,
-    title: "Architecture & Strategy",
-    description: "Strategic technology planning, system design, and digital transformation leadership with a focus on scalable, enterprise-grade solutions."
+    title: "AI coding setup for your team",
+    description: "Claude Code with rules for each repository, a separate review step, tests before every commit, and blocks on secrets and deployments. Your developers move faster and you keep control."
   },
   {
-    icon: Heart,
-    title: "Product & Solutions",
-    description: "End-to-end product delivery, stakeholder alignment, and business-driven technical solutions that create measurable outcomes."
-  },
-  {
-    icon: Lightbulb,
-    title: "Data Engineering",
-    description: "Design and optimization of scalable data pipelines, analytics platforms, and data-driven workflows for high-volume enterprise workloads."
+    icon: Shield,
+    title: "Review of code built with AI",
+    description: "An independent look at architecture, security, data access and tests before you launch or bring on real customers, with a clear list of what to fix first."
   },
   {
     icon: Brain,
-    title: "AI & Machine Learning",
-    description: "Applying AI/ML to enhance product capabilities — from predictive analytics and intelligent automation to personalization and decision-support systems — driving innovation and competitive advantage."
+    title: "AI features that reach production",
+    description: "Agents, document reading and assistants that work in a demo, made reliable with evaluation, guardrails, tracing and cost limits."
   },
   {
-    icon: Cloud,
-    title: "DevOps & Cloud Engineering",
-    description: "Implementing modern DevOps practices, CI/CD pipelines, Kubernetes orchestration, and cloud-native deployments (AWS/Azure) to ensure scalability, resilience, and faster time-to-market."
+    icon: Compass,
+    title: "Senior technical direction",
+    description: "Architecture decisions, delivery and team structure from someone who grew an engineering team from 1 to 35 people and still reviews code."
   }
 ]
 
@@ -53,7 +48,7 @@ export function AboutSection() {
               className="mb-8"
             >
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
-                <span className="text-2xl mr-2">👋</span> Hey <span className="text-2xl">👋</span>
+                What I help with
               </h2>
             </motion.div>
 
@@ -66,33 +61,24 @@ export function AboutSection() {
               className="space-y-6 text-gray-600 dark:text-gray-400 leading-relaxed"
             >
               <p>
-                Technology leader and architect with 16+ years of experience driving digital transformation and
-                product innovation across enterprise-scale platforms. I specialize in designing cloud-native
-                architectures, leading cross-functional teams, and delivering strategic technology solutions that
-                fuel business growth and operational excellence.
+                AI writes code quickly. The hard part is knowing whether that code is right, safe and ready
+                to release. <b>That is the problem I work on.</b>
               </p>
 
               <p>
-                Currently serving as <b>Chief Technology Officer at Catalys</b>, where I architect performance marketing
-                platforms and data engineering solutions that power high-volume analytics workloads. I bring expertise
-                in strategic planning, stakeholder management, and translating business requirements into scalable,
-                modern technical architectures.
+                I led the architecture of a transaction monitoring platform for a bank AML division that
+                handles more than 300,000 transactions a day, and delivered a debt collection platform used
+                by more than 50,000 people.
               </p>
 
               <p>
-                A big part of my work is <b>building and leading the teams that ship</b> — I grew an engineering
-                organization from a single person to 35, appointed and managed five tech leads, and owned technical
-                hiring and compensation as it scaled. I lead from the front, staying hands-on in architecture, code
-                review, and production debugging.
+                Today I am <b>Chief Technology Officer at Catalys</b>, where I took LLM and agent workflows
+                from prototype to production on a performance marketing platform.
               </p>
 
               <p>
-                With a proven track record in <b>end-to-end solutioning — from concept to deployment </b>— I combine strategic
-                vision with hands-on technical excellence. As a certified AWS Solution Architect and DevOps Engineer,
-              </p>
-              <p>
-                I bring deep expertise in <b> data engineering, microservices, and cloud-native systems </b> to drive innovation
-                and measurable business impact.
+                I also publish open source tools for AI coding. They are listed below, so you can read how I
+                work before you talk to me.
               </p>
             </motion.div>
           </motion.div>

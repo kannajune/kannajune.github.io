@@ -30,7 +30,7 @@ const systemDesignAreas = [
   {
     icon: Sparkles,
     title: "AI & LLM Systems",
-    description: "Architecting production AI systems — retrieval-augmented generation (RAG), semantic search, and LLM integration into enterprise products.",
+    description: "Architecting production AI systems, retrieval-augmented generation (RAG), semantic search, and LLM integration into enterprise products.",
     achievements: [
       "Designed RAG pipelines with vector databases for grounded, context-aware responses",
       "Integrated LLMs via streaming APIs and structured outputs for reliable enterprise use",
@@ -43,7 +43,7 @@ const systemDesignAreas = [
     title: "Agentic Architecture",
     description: "Designing autonomous, multi-agent AI systems that reason, plan, call tools, and collaborate to execute complex workflows end-to-end.",
     achievements: [
-      "Architected multi-agent orchestration with planner–executor patterns and shared memory",
+      "Architected multi-agent orchestration with planner and executor patterns and shared memory",
       "Built tool-calling and MCP-based integrations connecting agents to enterprise systems",
       "Engineered human-in-the-loop guardrails, tracing, and evaluation for reliable autonomy"
     ],
@@ -200,7 +200,7 @@ export function SystemDesignSection() {
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full mx-auto mb-6" />
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            Comprehensive expertise designing scalable, resilient, high-performance systems —
+            Comprehensive expertise designing scalable, resilient, high-performance systems,
             from high-scale SaaS and event-driven microservices to real-time IoT and
             production AI/LLM platforms.
           </p>

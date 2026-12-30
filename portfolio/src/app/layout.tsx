@@ -16,20 +16,17 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kannajune.github.io"),
-  title: "Kannan Dharmalingam — Hands-on Engineering Leader, Enterprise AI Delivery & Team Building",
+  title: "Kannan Dharmalingam: safe AI coding and AI delivery for software teams",
   description:
-    "Hands-on engineering leader with 16+ years building and scaling cloud-native platforms, agentic AI systems, and the teams that ship them. Enterprise AI delivery, team building, and software architecture.",
+    "CTO with 16+ years in software, mostly for banks and lenders. I help teams use AI safely: Claude Code setup, review of AI built code, and AI features that reach production.",
   keywords: [
-    "Engineering Leader",
-    "Head of Engineering",
-    "VP Engineering",
-    "Director of Engineering",
-    "Engineering Manager",
-    "Team Building",
+    "Claude Code setup",
+    "Claude Code consulting",
+    "AI code review",
+    "AI coding guardrails",
     "Enterprise AI Delivery",
     "Chief Technology Officer",
     "Cloud Solutions Architect",
-    "AWS Certified Solutions Architect",
     "AWS DevOps Engineer",
     "Agentic AI",
     "Agentic Development",
@@ -68,15 +65,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kannajune.github.io",
     siteName: "Kannan Dharmalingam",
-    title: "Kannan Dharmalingam — Hands-on Engineering Leader, Enterprise AI Delivery & Team Building",
+    title: "Kannan Dharmalingam: safe AI coding and AI delivery for software teams",
     description:
-      "16+ years building and scaling cloud-native platforms, agentic AI systems, and the teams that ship them. Enterprise AI delivery and team building.",
+    "CTO with 16+ years in software, mostly for banks and lenders. I help teams use AI safely: Claude Code setup, review of AI built code, and AI features that reach production.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kannan Dharmalingam — Hands-on Engineering Leader, Enterprise AI & Team Building",
+    title: "Kannan Dharmalingam: safe AI coding and AI delivery for software teams",
     description:
-      "16+ years building and scaling cloud-native platforms, agentic AI systems, and the teams that ship them. Enterprise AI delivery and team building.",
+    "CTO with 16+ years in software, mostly for banks and lenders. I help teams use AI safely: Claude Code setup, review of AI built code, and AI features that reach production.",
     creator: "@kannajune",
   },
 };
