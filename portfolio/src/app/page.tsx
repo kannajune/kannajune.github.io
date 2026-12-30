@@ -37,6 +37,8 @@ const skills = [
 ]
 
 const tools = [
+  // To publish the demo video, set `video` below to the link (YouTube, Loom or an MP4). Empty = hidden.
+  { title: "crossfireai", meta: "Published on PyPI", href: "https://github.com/kannajune/crossfireai", text: "A framework for multi agent debate between language models: two or more agents argue opposing sides of a question and a judge scores the exchange. It works with OpenAI, Anthropic, Gemini or a local model, and the core has no required dependencies.", video: "" },
   { title: "mcp-architect", meta: "Published on PyPI", href: "https://github.com/kannajune/mcp-architect", text: "Gives an AI coding assistant a map of your codebase: structure, dependencies, circular imports and risky files. It runs on your own machine and makes no network calls." },
   { title: "sql-copilot-agent", meta: "Built with Google ADK and Gemini", href: "https://github.com/kannajune/sql-copilot-agent", text: "An agent that answers questions from a database and adds or updates records. By default it asks before it writes, and it blocks hard deletes and schema changes." },
   { title: "schemaflow", meta: "TypeScript", href: "https://github.com/kannajune/schemaflow", text: "Reads the database schema from your code and draws it as a diagram you can query and edit. No database connection and no LLM." },
@@ -51,7 +53,7 @@ const jobs = [
   { title: "Independent Consultant", meta: "June 2010 to July 2013", text: "Websites and search optimisation for small businesses." },
 ]
 
-type Row = { title: string; text: string; meta?: string; href?: string }
+type Row = { title: string; text: string; meta?: string; href?: string; video?: string }
 
 function Rows({ items }: { items: Row[] }) {
   return (
@@ -63,6 +65,11 @@ function Rows({ items }: { items: Row[] }) {
             {r.meta && <small>{r.meta}</small>}
           </h3>
           <p>{r.text}</p>
+          {r.video && (
+            <p className="demo">
+              <a href={r.video} target="_blank" rel="noopener noreferrer">▶ Watch the demo</a>
+            </p>
+          )}
         </li>
       ))}
     </ul>
