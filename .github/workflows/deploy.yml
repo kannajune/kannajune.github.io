@@ -50,6 +50,10 @@ jobs:
       with:
         path: portfolio/out
         
+    # GitHub can take a few seconds to list a new upload
+    - name: Wait for the upload to be listed
+      run: sleep 45
+
     - name: Deploy to GitHub Pages
       id: deployment
       uses: actions/deploy-pages@v4
