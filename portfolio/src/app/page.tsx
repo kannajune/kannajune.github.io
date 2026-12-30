@@ -22,7 +22,7 @@ const work = [
   { title: "Transaction monitoring for a bank", meta: "Facctum, 2023 to 2024", text: "Designed the monitoring and alert platform for a bank's anti money laundering division, and led 10 engineers embedded with the bank. It handles more than 300,000 transactions a day." },
   { title: "Debt collection for lenders", meta: "Sumeru, 2016 to 2023", text: "Delivered a collections platform used by more than 50,000 people, and a collections product based on machine learning." },
   { title: "Loan origination and onboarding", meta: "Sumeru, 2016 to 2023", text: "Ran the lending products alongside collections: digital onboarding, loan applications, underwriting workflow and document management. Led the security testing and encryption work for them." },
-  { title: "AI in a marketing platform", meta: "Catalys, 2024 to present", text: "Took LLM, RAG and agent workflows from prototype to production, and built the data pipelines that bring in advertising data from Facebook and Google." },
+  { title: "AI in a marketing platform", meta: "Marketing technology company, 2024 to present", text: "Took LLM, RAG and agent workflows from prototype to production, and built the data pipelines that bring in advertising data from Facebook and Google." },
   { title: "Vending machine platform", meta: "Python, MQTT, C++", text: "Rebuilt an IoT system that polled its machines constantly so that it reacts to events. Cloud cost fell by more than 80% and no features were lost." },
 ]
 
@@ -37,6 +37,8 @@ const skills = [
 ]
 
 const tools = [
+  // To publish the demo video, set `video` below to the link (YouTube, Loom or an MP4). Empty = hidden.
+  { title: "crossfireai", meta: "Published on PyPI", href: "https://github.com/kannajune/crossfireai", text: "A framework for multi agent debate between language models: two or more agents argue opposing sides of a question and a judge scores the exchange. It works with OpenAI, Anthropic, Gemini or a local model, and the core has no required dependencies.", video: "" },
   { title: "mcp-architect", meta: "Published on PyPI", href: "https://github.com/kannajune/mcp-architect", text: "Gives an AI coding assistant a map of your codebase: structure, dependencies, circular imports and risky files. It runs on your own machine and makes no network calls." },
   { title: "sql-copilot-agent", meta: "Built with Google ADK and Gemini", href: "https://github.com/kannajune/sql-copilot-agent", text: "An agent that answers questions from a database and adds or updates records. By default it asks before it writes, and it blocks hard deletes and schema changes." },
   { title: "schemaflow", meta: "TypeScript", href: "https://github.com/kannajune/schemaflow", text: "Reads the database schema from your code and draws it as a diagram you can query and edit. No database connection and no LLM." },
@@ -44,14 +46,14 @@ const tools = [
 ]
 
 const jobs = [
-  { title: "Chief Technology Officer", meta: "Catalys, October 2024 to present", text: "I own engineering and technical strategy for a performance marketing platform built on React, FastAPI and Azure. I took its LLM, RAG and agent workflows from prototype to production." },
+  { title: "Chief Technology Officer", meta: "Marketing technology company, October 2024 to present", text: "I own engineering and technical strategy for a performance marketing platform built on React, FastAPI and Azure. I took its LLM, RAG and agent workflows from prototype to production." },
   { title: "Lead Consultant and Solutions Architect", meta: "Facctum, January 2023 to September 2024", text: "Led two product deliveries end to end for a bank's anti money laundering division: architecture, staffing, review and release." },
   { title: "Deputy CTO", meta: "Sumeru Enterprise Tiger Business Solutions, January 2016 to January 2023", text: "Joined as a senior engineer and built the web and mobile team from 1 to 35 people, with five tech leads. Clients included two global carmakers, an international card company, a leading Asian bank and several large Indian banks and lenders." },
   { title: "Technical Lead", meta: "Tesark Technologies, August 2013 to December 2015", text: "Promoted from associate engineer within a year. Led delivery across healthcare, education and online retail projects." },
   { title: "Independent Consultant", meta: "June 2010 to July 2013", text: "Websites and search optimisation for small businesses." },
 ]
 
-type Row = { title: string; text: string; meta?: string; href?: string }
+type Row = { title: string; text: string; meta?: string; href?: string; video?: string }
 
 function Rows({ items }: { items: Row[] }) {
   return (
@@ -63,6 +65,11 @@ function Rows({ items }: { items: Row[] }) {
             {r.meta && <small>{r.meta}</small>}
           </h3>
           <p>{r.text}</p>
+          {r.video && (
+            <p className="demo">
+              <a href={r.video} target="_blank" rel="noopener noreferrer">▶ Watch the demo</a>
+            </p>
+          )}
         </li>
       ))}
     </ul>
